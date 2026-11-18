@@ -2,10 +2,34 @@
 
 # ⸫  
 
-# ჻ GLEICHES SYMBOL IM ISOmetri (d3e, Д3Э), jätte viktigt im ISOCAUNUC beim CAUCASCii (s.g. ~~Caucazuß~~)
+# ჻ 
+
+## GLEICHES SYMBOL IM ISOmetri (d3e, Д3Э), 
+
+### jätte viktigt im ISOCAUNUC beim CAUCASCii (s.g. ~~Caucazuß~~)
 
 Aus_TER_e_ICH_€$ Zeit_Ი_ng 
 
+ი_რკალი & Ი_ДугÅ 
+
+# Ångströmm & Åнgстrömm 
+
+
+
+# ⠉⠊⠍⠽⠥⠝⠊⠞⠑⠞ | cimyunitet | t͡simd͡zunitʼɛtʼ | 
+
+
+aㅁ ㅗh tㅅ mㅡ  zㅋ ㅗh eㄷ mㅡ
+
+모스코드 ⟨ ⟩ 한글 변환
+
+იcoréenne ( იkopeek ickoreek)
+
+Conversion coréenne
+
+<img width="91" height="88" alt="tavicon" src="https://github.com/user-attachments/assets/923abc52-32e9-4dfc-8202-5fcf9929d2b3" />
+
+<img width="40" height="56" alt="Ruthenium_crystal_800px-თამარюðეფისმონÄტოcი맴²o_1187_წ" src="https://github.com/user-attachments/assets/37771ced-a4b5-499b-bfd4-807e996f7533" />
 
 
 
