@@ -31,6 +31,12 @@ Conversion coréenne
 
 <img width="40" height="56" alt="Ruthenium_crystal_800px-თამარюðეფისმონÄტოcი맴²o_1187_წ" src="https://github.com/user-attachments/assets/37771ced-a4b5-499b-bfd4-807e996f7533" />
 
+___
+___
+
+
+TbiicsA Unicode glyph statistics
+
 
 
 <table role="table">
