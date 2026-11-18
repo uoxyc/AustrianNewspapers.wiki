@@ -13,7 +13,7 @@ Aus_TER_e_ICH_€$ Zeit_Ი_ng
 ი_რკალი & Ი_ДугÅ <html>
 
 
-𝄐  ბორჯღალის<img width="28" height="27" alt="image" src="https://github.com/user-attachments/assets/3bf238a0-54af-40ee-a814-20503c2083ca" />elgoog
+𝄐  [ბორჯღალის](https://gurcu.org/ge/Article/Borcgala/3133)<img width="28" height="27" alt="image" src="https://github.com/user-attachments/assets/3bf238a0-54af-40ee-a814-20503c2083ca" />elgoog
 
 
 [𝄬](https://aibolem.github.io/unicodes/unicode.html#x1d100:~:text=1D12C-,%F0%9D%84%AC,-Musical%20Symbol%20Flat)örгjåljus ЭЛgoogÅ  ㅠэЛДㅁㅁГПµÅ 
