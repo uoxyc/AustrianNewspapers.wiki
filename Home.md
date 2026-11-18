@@ -1,5 +1,8 @@
 [Welcome to the AustrianNewspapers wiki!](https://github.com/uoxyc/AustrianNewspapers/wiki/Home/)
 
+# ⸫  
+
+# ჻ GLEICHES SYMBOL IM ISOmetri (d3e, Д3Э), jätte viktigt im ISOCAUNUC beim CAUCASCii (s.g. ~~Caucazuss~~)
 
 Aus_TER_e_ICH_€$ Zeit_Ი_ng 
 
