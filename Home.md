@@ -2,7 +2,7 @@
 
 # ⸫  
 
-# ჻ GLEICHES SYMBOL IM ISOmetri (d3e, Д3Э), jätte viktigt im ISOCAUNUC beim CAUCASCii (s.g. ~~Caucazuss~~)
+# ჻ GLEICHES SYMBOL IM ISOmetri (d3e, Д3Э), jätte viktigt im ISOCAUNUC beim CAUCASCii (s.g. ~~Caucazuß~~)
 
 Aus_TER_e_ICH_€$ Zeit_Ი_ng 
 
