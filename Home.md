@@ -10,7 +10,15 @@
 
 Aus_TER_e_ICH_€$ Zeit_Ი_ng 
 
-ი_რკალი & Ი_ДугÅ 
+ი_რკალი & Ი_ДугÅ <html>
+<body>
+<!--StartFragment-->
+𝄐
+
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 
 # Ångströmm & Åнgстrömm 
 
@@ -32,12 +40,16 @@ Conversion coréenne
 <img width="40" height="56" alt="Ruthenium_crystal_800px-თამარюðეფისმონÄტოcი맴²o_1187_წ" src="https://github.com/user-attachments/assets/37771ced-a4b5-499b-bfd4-807e996f7533" />
 
 ___
-___
-
 
 TbiicsA Unicode glyph statistics
 
+Apropå det på Ross128b Temperature. 213 K - 301 K (-60 °C; -76 °F - 27 °C; 82 °F)
 
+___
+
+
+
+Overall statistics 2023-04-26 - Version 2.0.0
 
 <table role="table">
 <thead>
