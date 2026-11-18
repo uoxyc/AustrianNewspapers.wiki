@@ -13,10 +13,10 @@ Aus_TER_e_ICH_€$ Zeit_Ი_ng
 ი_რკალი & Ი_ДугÅ <html>
 
 
-𝄐  ბორჯღალოს elgoog
+𝄐  ბორჯღალის<img width="28" height="27" alt="image" src="https://github.com/user-attachments/assets/3bf238a0-54af-40ee-a814-20503c2083ca" />elgoog
 
 
-𝄬örгjåljus ЭЛgoogÅ  ㅠэЛДㅁㅁГПµÅ 
+[𝄬](https://aibolem.github.io/unicodes/unicode.html#x1d100:~:text=1D12C-,%F0%9D%84%AC,-Musical%20Symbol%20Flat)örгjåljus ЭЛgoogÅ  ㅠэЛДㅁㅁГПµÅ 
 
 <html>
 <body>
@@ -29,9 +29,15 @@ Aus_TER_e_ICH_€$ Zeit_Ი_ng
 # Ångströmm & Åнgстrömm 
 
 
+# [⠉⠊⠍⠽⠥⠝⠊⠞⠑⠞](https://aibolem.github.io/morse/) | cimyunitet | [t͡simd͡zunitʼɛtʼ](https://anbani.ge/sv/converter?t=⠉⠊⠍⠽⠥⠝⠊⠞⠑⠞)|
 
-# ⠉⠊⠍⠽⠥⠝⠊⠞⠑⠞ | cimyunitet | t͡simd͡zunitʼɛtʼ | 
+(URI ⠉⠊⠍⠽⠥⠝⠊⠞⠑⠞ = %E2%A0%89%E2%A0%8A%E2%A0%8D%E2%A0%BD%E2%A0%A5%E2%A0%9D%E2%A0%8A%E2%A0%9E%E2%A0%91%E2%A0%9E) 
 
+Accidentaly "alles klar"
+
+<img width="946" height="528" alt="image" src="https://github.com/user-attachments/assets/cc1deeaf-0bc3-4501-ad83-cb6b73e65982" />
+
+Y.K.W.I.M.?çç
 
 aㅁ ㅗh tㅅ mㅡ  zㅋ ㅗh eㄷ mㅡ
 
@@ -51,6 +57,7 @@ TbiicsA Unicode glyph statistics
 
 Apropå det på Ross128b Temperature. 213 K - 301 K (-60 °C; -76 °F - 27 °C; 82 °F)
 
+[ოჰ მუ goш](https://cloud.google.com/text-to-speech#put-text-to-speech-into-action)
 ___
 
 
